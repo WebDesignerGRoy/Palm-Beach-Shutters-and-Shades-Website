@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Gallery | Palm Beach Shutters & Shades</title>
+  <meta name="description" content="Explore our curated selection of premium shutters, shades, drapes, and blinds.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo-text"><span class="brand">Palm Beach</span><span class="sub">Shutters &amp; Shades</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Product Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+    <a href="tel:5612854700" class="nav-phone">📞 561.285.4700</a>
+    <button class="hamburger" onclick="openMobileNav()">☰</button>
+  </div>
+</header>
+<div class="mobile-overlay" onclick="closeMobileNav()"></div>
+<nav class="mobile-nav">
+  <button class="close-btn" onclick="closeMobileNav()">✕</button>
+  <ul class="mobile-nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Product Gallery</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+  </ul>
+  <a href="tel:5612854700" class="mobile-nav-phone">📞 561.285.4700</a>
+</nav>
+
+<section class="section section-secondary" style="padding-top:7rem">
+  <div class="container section-center">
+    <p class="section-sub">Our Collections</p>
+    <h1 class="section-title">Product Gallery</h1>
+    <p class="section-desc">Explore our curated selection of premium window treatments, designed to elevate every room in your home.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-tabs">
+      <button class="filter-btn active" data-cat="All" onclick="filterProducts('All')">All</button>
+      <button class="filter-btn" data-cat="Shades" onclick="filterProducts('Shades')">Shades</button>
+      <button class="filter-btn" data-cat="Drapes" onclick="filterProducts('Drapes')">Drapes</button>
+      <button class="filter-btn" data-cat="Blinds" onclick="filterProducts('Blinds')">Blinds</button>
+      <button class="filter-btn" data-cat="Shutters" onclick="filterProducts('Shutters')">Shutters</button>
+    </div>
+
+    <div class="product-detail-grid">
+      <div class="product-detail-card reveal" data-cat="Shades">
+        <div class="img-wrap"><img src="images/product-shades.jpg" alt="Roller Shades"></div>
+        <span class="cat">Shades</span><h3>Roller Shades</h3><p>Clean lines and modern appeal for any room.</p>
+      </div>
+      <div class="product-detail-card reveal" data-cat="Shades">
+        <div class="img-wrap"><img src="images/product-shades.jpg" alt="Roman Shades"></div>
+        <span class="cat">Shades</span><h3>Roman Shades</h3><p>Elegant fabric folds that add warmth and texture.</p>
+      </div>
+      <div class="product-detail-card reveal" data-cat="Drapes">
+        <div class="img-wrap"><img src="images/product-drapes.jpg" alt="Sheer Drapes"></div>
+        <span class="cat">Drapes</span><h3>Sheer Drapes</h3><p>Soft, flowing fabric that filters natural light beautifully.</p>
+      </div>
+      <div class="product-detail-card reveal" data-cat="Drapes">
+        <div class="img-wrap"><img src="images/product-drapes.jpg" alt="Blackout Drapes"></div>
+        <span class="cat">Drapes</span><h3>Blackout Drapes</h3><p>Total light control for bedrooms and media rooms.</p>
+      </div>
+      <div class="product-detail-card reveal" data-cat="Blinds">
+        <div class="img-wrap"><img src="images/product-blinds.jpg" alt="Wood Blinds"></div>
+        <span class="cat">Blinds</span><h3>Wood Blinds</h3><p>Timeless warmth with natural wood grain textures.</p>
+      </div>
+      <div class="product-detail-card reveal" data-cat="Blinds">
+        <div class="img-wrap"><img src="images/product-blinds.jpg" alt="Faux Wood Blinds"></div>
+        <span class="cat">Blinds</span><h3>Faux Wood Blinds</h3><p>Moisture-resistant durability with the look of real wood.</p>
+      </div>
+      <div class="product-detail-card reveal" data-cat="Shutters">
+        <div class="img-wrap"><img src="images/product-shutters.jpg" alt="Plantation Shutters"></div>
+        <span class="cat">Shutters</span><h3>Plantation Shutters</h3><p>Classic elegance that adds value to your home.</p>
+      </div>
+      <div class="product-detail-card reveal" data-cat="Shutters">
+        <div class="img-wrap"><img src="images/product-shutters.jpg" alt="Cafe Shutters"></div>
+        <span class="cat">Shutters</span><h3>Cafe Shutters</h3><p>Privacy on the bottom, light from above — perfect for kitchens.</p>
+      </div>
+    </div>
+
+    <div class="section-center reveal" style="margin-top:5rem">
+      <p style="color:var(--muted-foreground);margin-bottom:1.5rem">Can't decide? Let us help you choose the perfect treatment for your space.</p>
+      <a href="contact.html" class="btn btn-primary">Book a Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h3>Palm Beach</h3><p class="sub">Shutters &amp; Shades</p><p class="desc">Serving all of South Florida and the Treasure Coast. We bring the showroom to your home.</p></div>
+      <div><h4>Sitemap</h4><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="products.html">Product Gallery</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h4>Contact</h4><a href="tel:5612854700" class="footer-contact-item"><span class="icon">📞</span> 561.285.4700</a><a href="mailto:info@palmbeachshuttersandshades.com" class="footer-contact-item"><span class="icon">✉</span> info@palmbeachshuttersandshades.com</a><div class="footer-contact-item"><span class="icon">📍</span> Serving all of South Florida and the Treasure Coast</div></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 Palm Beach Shutters and Shades. All Rights Reserved.</p></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
